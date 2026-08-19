@@ -1,0 +1,57 @@
+.contact {
+  padding: 120px 0;
+}
+
+.contactGrid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 80px;
+
+  align-items: start;
+}
+
+.label {
+  margin-bottom: 15px;
+
+  color: var(--accent);
+
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.contactGrid h2 {
+  max-width: 550px;
+
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.contactGrid h2 span {
+  color: var(--text-muted);
+}
+
+.description {
+  max-width: 500px;
+
+  margin-top: 25px;
+
+  color: var(--text-secondary);
+
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 80px 0;
+  }
+
+  .contactGrid {
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+  }
+}
